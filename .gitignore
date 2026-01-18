@@ -15,3 +15,16 @@ dataset/
 
 # Virtual environments
 .venv
+
+
+processed_datasets/
+
+!requirements.txt
+
+
+# Ignorer tout le dossier results
+results/*
+
+# Ne pas ignorer le sous-dossier ARABART_MERGED
+!results/ARABART_MERGED/
+!results/ARABART_MERGED/**
